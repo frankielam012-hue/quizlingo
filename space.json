@@ -1,0 +1,13 @@
+{
+  "description": "An open-source personalised English learning space for secondary students to practise during 15 to 30 minute commutes, with daily quizzes, weakness tracking and social competition games with friends.",
+  "entry": "client/dist/index.html",
+  "name": "Quizlingo",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "quizlingo",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}
